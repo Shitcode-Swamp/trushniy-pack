@@ -10,6 +10,12 @@ A vanilla-style resource pack for **Minecraft Java 26.2** (works on 26.1 – 26.
 2. Put it in `.minecraft/resourcepacks`.
 3. Options → Resource Packs → move **Trushniy Pack** to the right.
 
+### On a server
+
+Don't use GitHub's green **Code → Download ZIP** button: it wraps the files in extra folders and Minecraft won't load it.
+Use the release file instead. Each release's notes contain the two lines to paste into `server.properties`
+(`resource-pack=` with the release download link and `resource-pack-sha1=` with its hash).
+
 ## What's inside
 
 | Vanilla | Becomes |
