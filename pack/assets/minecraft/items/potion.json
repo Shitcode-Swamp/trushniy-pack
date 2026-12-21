@@ -1,0 +1,153 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          "Chateau Mooton",
+          "chateau mooton",
+          "CHATEAU MOOTON"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/chateau_mooton"
+        }
+      },
+      {
+        "when": [
+          "Opus Ore",
+          "opus ore",
+          "OPUS ORE"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/opus_ore"
+        }
+      },
+      {
+        "when": [
+          "Screaming Goat",
+          "screaming goat",
+          "SCREAMING GOAT"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/screaming_goat"
+        }
+      },
+      {
+        "when": [
+          "Sassicraftia",
+          "sassicraftia",
+          "SASSICRAFTIA"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/sassicraftia"
+        }
+      },
+      {
+        "when": [
+          "Dom Creeperignon",
+          "dom creeperignon",
+          "DOM CREEPERIGNON"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/dom_creeperignon"
+        }
+      },
+      {
+        "when": [
+          "Moet Chunkdon",
+          "moet chunkdon",
+          "MOET CHUNKDON"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/moet_chunkdon"
+        }
+      },
+      {
+        "when": [
+          "Amethyst Cristal",
+          "amethyst cristal",
+          "AMETHYST CRISTAL"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/amethyst_cristal"
+        }
+      },
+      {
+        "when": [
+          "Piglin Montrachet",
+          "piglin montrachet",
+          "PIGLIN MONTRACHET"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/piglin_montrachet"
+        }
+      },
+      {
+        "when": [
+          "Whispering Enderman",
+          "whispering enderman",
+          "WHISPERING ENDERMAN"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/whispering_enderman"
+        }
+      },
+      {
+        "when": [
+          "Endeman Port",
+          "endeman port",
+          "ENDEMAN PORT"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine/endeman_port"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:potion_contents",
+      "cases": [
+        {
+          "when": [
+            {
+              "potion": "minecraft:swiftness"
+            },
+            {
+              "potion": "minecraft:long_swiftness"
+            },
+            {
+              "potion": "minecraft:strong_swiftness"
+            }
+          ],
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/revo_can"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/potion",
+        "tints": [
+          {
+            "type": "minecraft:potion",
+            "default": -13083194
+          }
+        ]
+      }
+    }
+  }
+}

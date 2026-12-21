@@ -1,0 +1,16 @@
+Rename a drinkable potion in an anvil to one of these names
+(capital letters as shown, or all lowercase, or ALL CAPS):
+
+Chateau Mooton         Bordeaux first growth. Notes of wheat, leather and distant mooing.
+Opus Ore               Napa icon, mined at Y=-59. Firm tannins, diamond finish.
+Screaming Goat         Cult Cabernet. Allocation only. AAAAAAA!
+Sassicraftia           Super-Tuscan, aged on a crafting table.
+Dom Creeperignon       Prestige cuvee. Pops louder than expected.
+Moet Chunkdon          Imperial Brut, loaded with fresh chunks.
+Amethyst Cristal       Clear-glass Champagne for amethyst collectors.
+Piglin Montrachet      Grand cru white Burgundy. Pay in gold ingots.
+Whispering Enderman    Provence rose. Don't look it in the eye.
+Endeman Port           Vintage port from the outer islands. Teleports to your head.
+
+Other renames:
+Раф на хуєсосовом      Rename a honey bottle -> cup of raf coffee on a saucer.

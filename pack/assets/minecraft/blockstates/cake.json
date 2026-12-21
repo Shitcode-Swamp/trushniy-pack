@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "minecraft:block/paska_bites0"
+    },
+    "bites=1": {
+      "model": "minecraft:block/paska_bites1"
+    },
+    "bites=2": {
+      "model": "minecraft:block/paska_bites2"
+    },
+    "bites=3": {
+      "model": "minecraft:block/paska_bites3"
+    },
+    "bites=4": {
+      "model": "minecraft:block/paska_bites4"
+    },
+    "bites=5": {
+      "model": "minecraft:block/paska_bites5"
+    },
+    "bites=6": {
+      "model": "minecraft:block/paska_bites6"
+    }
+  }
+}

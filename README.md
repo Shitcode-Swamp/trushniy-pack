@@ -1,0 +1,55 @@
+# Trushniy Pack
+
+![Trushniy Pack](art/cover.png)
+
+A vanilla-style resource pack for **Minecraft Java 26.2** (works on 26.1 – 26.3, pack formats 84 – 99) with a Ukrainian university flavour.
+
+## Install
+
+1. Download `Trushniy-Pack.zip` from the latest [release](../../releases).
+2. Put it in `.minecraft/resourcepacks`.
+3. Options → Resource Packs → move **Trushniy Pack** to the right.
+
+## What's inside
+
+| Vanilla | Becomes |
+|---|---|
+| Spyglass | 3D vintage film camera (copper + amethyst), old-school SLR viewfinder overlay, shutter and focus sounds |
+| Overworld / Nether music | C418's original tracks only (uses the tracks already in the game, no audio shipped) |
+| Spears (all 7 tiers) | 3D spears with leaf blade, socket, lugs, cloth grip |
+| Shield (plain) | Round Spartan aspis with a red Λ; banner shields stay vanilla |
+| Cake | Ukrainian paska with icing and sprinkles (all 7 bite stages) |
+| Beetroot soup | Borsch in a wooden bowl with smetana and dill |
+| Pumpkin pie | Kyiv cake |
+| Potion of Swiftness | Revo can |
+| Suspicious stew | Instant noodles ("Студентська") |
+
+### Rename in an anvil
+
+Rename a **drinkable potion** (a water bottle works) to get a 3D wine bottle:
+
+| Name | Bottle |
+|---|---|
+| Chateau Mooton | Bordeaux, cow label |
+| Opus Ore | Bordeaux, diamond-ore label |
+| Screaming Goat | Bordeaux, goat label |
+| Sassicraftia | Bordeaux, blue star |
+| Dom Creeperignon | Champagne, creeper shield |
+| Moet Chunkdon | Champagne, red/gold |
+| Amethyst Cristal | Clear Champagne |
+| Piglin Montrachet | White Burgundy |
+| Whispering Enderman | Provence rosé |
+| Endeman Port | Port with red wax |
+
+Rename a **honey bottle** to `Раф на хуєсосовом` to get a cup of raf on a saucer.
+
+Names work as shown, all lowercase or ALL CAPS.
+
+## Repo layout
+
+- `pack/` – the resource pack itself (zip this folder's contents)
+- `art/` – cover image and 512 px icon
+- `tools/` – the Python scripts that generated the models and textures (they expect vanilla reference textures that are not included here)
+- `CHANGELOG.md` – what changed in each edition
+
+Releases are built automatically: pushing a tag like `v1.0` zips `pack/` and attaches it to a GitHub release.
