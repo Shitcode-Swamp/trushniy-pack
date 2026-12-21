@@ -52,4 +52,4 @@ Names work as shown, all lowercase or ALL CAPS.
 - `tools/` – the Python scripts that generated the models and textures (they expect vanilla reference textures that are not included here)
 - `CHANGELOG.md` – what changed in each edition
 
-Releases are built automatically: pushing a tag like `v1.0` zips `pack/` and attaches it to a GitHub release.
+Releases are built automatically: every push to `main` that changes the pack zips `pack/` and publishes the release for the version in `VERSION`.
