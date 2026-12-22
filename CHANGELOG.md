@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2
+
+- Kittens (all 11 coats) get bigger, adult-style 2-pixel eyes instead of the one-pixel ones from 26.1
+
 ## v1.1
 
 - Music disc **cat** now plays *4 Leafs, Moshin – Забуваю як з тобою дихать* (shared with permission by the artist's friend)

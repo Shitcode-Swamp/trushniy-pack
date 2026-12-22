@@ -29,6 +29,7 @@ Use the release file instead. Each release's notes contain the two lines to past
 | Pumpkin pie | Kyiv cake |
 | Potion of Swiftness | Revo can |
 | Splash Potion of Swiftness | Revo Grenade |
+| Kittens (all coats) | Adult-style 2-pixel eyes |
 | Music disc *cat* | Plays *4 Leafs, Moshin – Забуваю як з тобою дихать* |
 | Suspicious stew | Instant noodles ("Студентська") |
 
