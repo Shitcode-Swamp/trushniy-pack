@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3
+
+- Puppies (normal and tamed, all 9 coats) get the adult wolf's 2-pixel eyes; angry puppies unchanged
+
 ## v1.2
 
 - Kittens (all 11 coats) get bigger, adult-style 2-pixel eyes instead of the one-pixel ones from 26.1
