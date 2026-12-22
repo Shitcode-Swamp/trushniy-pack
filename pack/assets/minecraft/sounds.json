@@ -356,5 +356,14 @@
         "stream": true
       }
     ]
+  },
+  "music_disc.cat": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/leafs_moshin",
+        "stream": true
+      }
+    ]
   }
 }

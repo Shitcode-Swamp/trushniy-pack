@@ -5,5 +5,8 @@
   "item.minecraft.beetroot_soup": "Борщ",
   "item.minecraft.pumpkin_pie": "Киевский торт",
   "item.minecraft.suspicious_stew": "Лапша «Студенческая»",
-  "item.minecraft.potion.effect.swiftness": "Revo"
+  "item.minecraft.potion.effect.swiftness": "Revo",
+  "item.minecraft.splash_potion.effect.swiftness": "Revo-граната",
+  "jukebox_song.minecraft.cat": "4 Leafs, Moshin - Забуваю як з тобою дихать",
+  "item.minecraft.music_disc_cat.desc": "4 Leafs, Moshin - Забуваю як з тобою дихать"
 }

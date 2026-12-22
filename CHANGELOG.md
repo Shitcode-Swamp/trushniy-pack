@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1
+
+- Music disc **cat** now plays *4 Leafs, Moshin – Забуваю як з тобою дихать* (shared with permission by the artist's friend)
+- Rename the cat disc to `Leaf's Moshin` for a four-leaf-clover label
+- Splash Potion of Swiftness → **Revo Grenade** (Revo can with a striker lever, pull ring and hazard tape)
+
 ## v1.0 – first edition
 
 - Spyglass → 3D vintage camera with an SLR viewfinder overlay and shutter/focus sounds

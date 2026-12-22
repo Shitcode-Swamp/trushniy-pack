@@ -28,6 +28,8 @@ Use the release file instead. Each release's notes contain the two lines to past
 | Beetroot soup | Borsch in a wooden bowl with smetana and dill |
 | Pumpkin pie | Kyiv cake |
 | Potion of Swiftness | Revo can |
+| Splash Potion of Swiftness | Revo Grenade |
+| Music disc *cat* | Plays *4 Leafs, Moshin – Забуваю як з тобою дихать* |
 | Suspicious stew | Instant noodles ("Студентська") |
 
 ### Rename in an anvil
@@ -48,6 +50,8 @@ Rename a **drinkable potion** (a water bottle works) to get a 3D wine bottle:
 | Endeman Port | Port with red wax |
 
 Rename a **honey bottle** to `Раф на хуєсосовом` to get a cup of raf on a saucer.
+
+Rename the **cat music disc** to `Leaf's Moshin` for a four-leaf-clover label (the song plays on every cat disc).
 
 Names work as shown, all lowercase or ALL CAPS.
 

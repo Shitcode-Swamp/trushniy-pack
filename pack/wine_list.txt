@@ -14,3 +14,4 @@ Endeman Port           Vintage port from the outer islands. Teleports to your he
 
 Other renames:
 Раф на хуєсосовом      Rename a honey bottle -> cup of raf coffee on a saucer.
+Leaf's Moshin          Rename the cat music disc -> four-leaf-clover label.

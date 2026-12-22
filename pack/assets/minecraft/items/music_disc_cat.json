@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          "Leaf's Moshin",
+          "leaf's moshin",
+          "LEAF'S MOSHIN",
+          "Leafs Moshin",
+          "leafs moshin"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/music_disc_leafs_moshin"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/music_disc_cat"
+    }
+  }
+}

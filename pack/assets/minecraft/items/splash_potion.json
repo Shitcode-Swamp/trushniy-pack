@@ -1,0 +1,36 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:potion_contents",
+    "cases": [
+      {
+        "when": [
+          {
+            "potion": "minecraft:swiftness"
+          },
+          {
+            "potion": "minecraft:long_swiftness"
+          },
+          {
+            "potion": "minecraft:strong_swiftness"
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/revo_grenade"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/splash_potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    }
+  }
+}
