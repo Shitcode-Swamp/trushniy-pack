@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4
+
+- Open-frame helmets: every helmet (leather, chainmail, iron, gold, diamond, netherite, copper, turtle shell) is now just a rim, brow band and nose guard, so the skin's face and hair stay visible; armor trims follow the same shape on helmets
+
 ## v1.3
 
 - Puppies (normal and tamed, all 9 coats) get the adult wolf's 2-pixel eyes; angry puppies unchanged
