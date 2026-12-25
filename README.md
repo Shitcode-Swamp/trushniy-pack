@@ -29,7 +29,7 @@ Use the release file instead. Each release's notes contain the two lines to past
 | Pumpkin pie | Kyiv cake |
 | Potion of Swiftness | Revo can |
 | Splash Potion of Swiftness | Revo Grenade |
-| Helmets (all materials, worn) | Crowns in the material's colours, so you still see the skin's whole face |
+| Helmets (all materials, worn) | Laurel wreaths in the material's colours, so you still see the skin's whole face |
 | Kittens (all coats) | Adult-style 2-pixel eyes |
 | Puppies (all coats, normal + tamed) | Adult-style 2-pixel eyes |
 | Music disc *cat* | Plays *4 Leafs, Moshin – Забуваю як з тобою дихать* |

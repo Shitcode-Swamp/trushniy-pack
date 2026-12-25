@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6
+
+- Worn helmets are now laurel wreaths: shaped leaves on a curved stem, a medallion at the front and a ribbon knot at the back, in each material's colours (leather wreaths are dyeable). The face and hair stay visible. Replaces the v1.5 crowns.
+- Armor textures are now double resolution (chestplates, leggings and boots are scaled up pixel-for-pixel, so they look the same). Trims don't show on worn wreaths.
+
 ## v1.5
 
 - Worn helmets are now crowns (open top, pointed band, small gems) in each material's colours, so the skin's whole face shows; leather stays dyeable. Replaces v1.4's open frames. Trims don't show on worn crowns.
