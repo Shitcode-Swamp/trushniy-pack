@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5
+
+- Worn helmets are now crowns (open top, pointed band, small gems) in each material's colours, so the skin's whole face shows; leather stays dyeable. Replaces v1.4's open frames. Trims don't show on worn crowns.
+
 ## v1.4
 
 - Open-frame helmets: every helmet (leather, chainmail, iron, gold, diamond, netherite, copper, turtle shell) is now just a rim, brow band and nose guard, so the skin's face and hair stay visible; armor trims follow the same shape on helmets
